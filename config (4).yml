@@ -1,0 +1,183 @@
+# ===================================================================
+# Konfiguracja BrutalSklep — Sklep PvP za pieniądze (BrutalBox)
+# Wymaga: Vault + plugin ekonomii (np. EssentialsX)
+# ===================================================================
+
+gui:
+  title: "<gradient:#38BDF8:#1D4ED8><bold>Sklep PvP BrutalBox</bold></gradient>"
+  currency-symbol: "$"
+
+messages:
+  prefix: "<gradient:#38BDF8:#1D4ED8><bold>BrutalBox</bold></gradient> <#475569>» "
+  no-permission: "<#EF4444>Nie masz uprawnień do tej komendy!"
+  no-economy: "<#EF4444>Brak pluginu ekonomii (Vault / EssentialsX) na serwerze!"
+  not-enough-money: "<#EF4444>Nie stać Cię! Potrzebujesz <#38BDF8>%price% <#EF4444>(masz %balance%)."
+  bought: "<#38BDF8>Kupiono <#E0F2FE>%amount%x %item% <#38BDF8>za <#34D399>%price%<#38BDF8>!"
+  reloaded: "<#38BDF8>Przeładowano przedmioty w sklepie PvP!"
+
+items:
+  zlote_jablko:
+    slot: 11
+    category: "leczenie"
+    name: "Złote Jabłko"
+    description: "Podstawowy ref do szybkiej regeneracji w walce."
+    material: "GOLDEN_APPLE"
+    amount: 8
+    price: 250
+    potion-type: ""
+    enchants: ""
+    command: ""
+  kox_jablko:
+    slot: 12
+    category: "leczenie"
+    name: "Kox (Zaklęte Jabłko)"
+    description: "Potężna absorpcja i odporność na kluczowy moment PvP."
+    material: "ENCHANTED_GOLDEN_APPLE"
+    amount: 1
+    price: 1500
+    potion-type: ""
+    enchants: ""
+    command: ""
+  totem:
+    slot: 13
+    category: "leczenie"
+    name: "Totem Nieśmiertelności"
+    description: "Ratuje życie przed śmiertelnym ciosem na arenie."
+    material: "TOTEM_OF_UNDYING"
+    amount: 1
+    price: 2500
+    potion-type: ""
+    enchants: ""
+    command: ""
+  perla_kresu:
+    slot: 14
+    category: "leczenie"
+    name: "Perła Kresu"
+    description: "Błyskawiczny pościg za wrogiem lub ucieczka z pułapki."
+    material: "ENDER_PEARL"
+    amount: 4
+    price: 400
+    potion-type: ""
+    enchants: ""
+    command: ""
+  steki:
+    slot: 15
+    category: "leczenie"
+    name: "Pieczony Stek"
+    description: "Najlepsze jedzenie na długie starcia BoxPvP."
+    material: "COOKED_BEEF"
+    amount: 32
+    price: 100
+    potion-type: ""
+    enchants: ""
+    command: ""
+  sila_2:
+    slot: 20
+    category: "mikstury"
+    name: "Mikstura Siły II"
+    description: "Zwiększa obrażenia zadawane mieczem (1:30)."
+    material: "POTION"
+    amount: 1
+    price: 600
+    potion-type: "STRONG_STRENGTH"
+    enchants: ""
+    command: ""
+  szybkosc_2:
+    slot: 21
+    category: "mikstury"
+    name: "Mikstura Szybkości II"
+    description: "Zwiększa szybkość ruchu +40% na arenie (1:30)."
+    material: "POTION"
+    amount: 1
+    price: 450
+    potion-type: "STRONG_SWIFTNESS"
+    enchants: ""
+    command: ""
+  regeneracja_2:
+    slot: 22
+    category: "mikstury"
+    name: "Mikstura Regeneracji II"
+    description: "Szybko odnawia utracone serca podczas pojedynku."
+    material: "POTION"
+    amount: 1
+    price: 500
+    potion-type: "STRONG_REGENERATION"
+    enchants: ""
+    command: ""
+  ogien_odpornosc:
+    slot: 23
+    category: "mikstury"
+    name: "Odporność na Ogień (8:00)"
+    description: "Chroni przed mieczem z Zaklętym Ogniem i lawą."
+    material: "POTION"
+    amount: 1
+    price: 350
+    potion-type: "LONG_FIRE_RESISTANCE"
+    enchants: ""
+    command: ""
+  rzutka_leczenia:
+    slot: 24
+    category: "mikstury"
+    name: "Rzutka Leczenia II"
+    description: "Natychmiastowe leczenie serc rzucane pod nogi."
+    material: "SPLASH_POTION"
+    amount: 3
+    price: 750
+    potion-type: "STRONG_HEALING"
+    enchants: ""
+    command: ""
+  fajerwerki:
+    slot: 29
+    category: "walka"
+    name: "Fajerwerki do Elytry"
+    description: "Rakiety mocy II idealne do latania na Elytrze PvP."
+    material: "FIREWORK_ROCKET"
+    amount: 16
+    price: 350
+    potion-type: ""
+    enchants: ""
+    command: ""
+  pajeczyna:
+    slot: 30
+    category: "walka"
+    name: "Pajęczyna PvP"
+    description: "Zatrzymuje przeciwnika w miejscu i odcina ucieczkę."
+    material: "COBWEB"
+    amount: 8
+    price: 300
+    potion-type: ""
+    enchants: ""
+    command: ""
+  krysztal_kresu:
+    slot: 31
+    category: "walka"
+    name: "Kryształ Kresu"
+    description: "Eksplozywna broń do Crystal PvP na arenie."
+    material: "END_CRYSTAL"
+    amount: 4
+    price: 1200
+    potion-type: ""
+    enchants: ""
+    command: ""
+  luk_pvp:
+    slot: 32
+    category: "walka"
+    name: "Łuk PvP (Moc V)"
+    description: "Zaklęty łuk z Płomieniem i Nieskończonością."
+    material: "BOW"
+    amount: 1
+    price: 1800
+    potion-type: ""
+    enchants: "power:5, flame:1, infinity:1, unbreaking:3"
+    command: ""
+  strzaly:
+    slot: 33
+    category: "walka"
+    name: "Strzały"
+    description: "Zapas strzał do łuku oraz kuszy PvP."
+    material: "ARROW"
+    amount: 32
+    price: 120
+    potion-type: ""
+    enchants: ""
+    command: ""

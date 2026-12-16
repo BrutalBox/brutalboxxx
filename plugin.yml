@@ -1,0 +1,23 @@
+name: BrutalSety
+version: '1.0.0'
+main: pl.brutalbox.sety.BrutalSetyPlugin
+api-version: '26.4'
+author: BrutalBox
+description: Świąteczne sety customowe 12 poziomów (niezniszczalne główki, skórzane zbroje, miecze, kilofy, elytry)
+
+commands:
+  sety:
+    description: Otwiera katalog 12 poziomów Świątecznych Setów lub nadaje zestawy graczom
+    aliases:
+      - set
+      - swiateczne
+      - zestawy
+    usage: /sety [give <gracz> <id|poziom> [all|head|chestplate|leggings|boots|sword|pickaxe|elytra]|list|reload]
+
+permissions:
+  brutalsety.use:
+    description: Pozwala przeglądać 12 poziomów Świątecznych Setów w GUI
+    default: true
+  brutalsety.admin:
+    description: Pozwala nadawać sety graczom i przeładowywać konfigurację
+    default: op

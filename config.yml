@@ -1,0 +1,284 @@
+# ===================================================================
+# Konfiguracja BrutalSety — Świąteczne Sety Customowe (12 Poziomów)
+# Serwer: BrutalBox | Paper 26.4 | Java 25
+# ===================================================================
+
+gui:
+  title: "<gradient:#38BDF8:#1D4ED8><bold>Świąteczne Sety BoxPvP (12 Poziomów)</bold></gradient>"
+
+messages:
+  prefix: "<gradient:#38BDF8:#1D4ED8><bold>BrutalBox</bold></gradient> <#475569>» "
+  no-permission: "<#EF4444>Nie masz uprawnień do tej komendy!"
+  set-not-found: "<#EF4444>Nie znaleziono zestawu o nazwie lub poziomie <#38BDF8>%set%<#EF4444>."
+  player-offline: "<#EF4444>Gracz <#38BDF8>%player% <#EF4444>jest offline."
+  given-sender: "<#38BDF8>Nadano zestaw %set% <#94A3B8>(%part%) <#38BDF8>graczowi <#E0F2FE>%player%<#38BDF8>!"
+  given-target: "<#38BDF8>Otrzymałeś świąteczny ekwipunek: %set% <#94A3B8>(Niezniszczalny ∞)!"
+  head-cannot-place: "<#38BDF8>To jest hełm zestawu! Kliknij prawym przyciskiem w powietrze lub włóż go w slot hełmu."
+  head-equipped: "<#38BDF8>Założono świąteczną główkę %set% <#38BDF8>na głowę!"
+  reloaded: "<#38BDF8>Przeładowano konfigurację 12 Świątecznych Setów!"
+
+sets:
+  balwan:
+    level: 1
+    gui-slot: 10
+    character-name: "Bałwan"
+    display-name: "Mroźnego Bałwana"
+    gradient-start: "#F8FAFC"
+    gradient-end: "#93C5FD"
+    leather-color: "#E2E8F0"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZkZmQxZjc1MzhjMDQwMjU4YmU3YTkxNDQ2ZGE4OWVkODQ1Y2M1ZWY3MjhlYjVlNjkwNTQzMzc4ZmNmNCJ9fX0="
+    head-owner: ""
+    sword-material: "IRON_SWORD"
+    pickaxe-material: "IRON_PICKAXE"
+    armor-total: 4
+    armor-toughness: 4
+    knockback-resistance: 0
+    bonus-health: 0
+    sword-damage: 2
+    protection-level: 2
+    sharpness-level: 2
+    efficiency-level: 2
+    fortune-level: 1
+    unbreakable: true
+  piernik:
+    level: 2
+    gui-slot: 11
+    character-name: "Piernik"
+    display-name: "Piernikowego Ludzika"
+    gradient-start: "#F59E0B"
+    gradient-end: "#B45309"
+    leather-color: "#B45309"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RiNTQ0MjlkZWM1YjNmN2VmNDBlOGJjM2ZmMTk5NWNlZjY5NmEzNTAyOGY3ODJmNjM5MWMyYjU1MTFiYmUifX19"
+    head-owner: ""
+    sword-material: "IRON_SWORD"
+    pickaxe-material: "IRON_PICKAXE"
+    armor-total: 8
+    armor-toughness: 6
+    knockback-resistance: 0
+    bonus-health: 0
+    sword-damage: 4
+    protection-level: 4
+    sharpness-level: 4
+    efficiency-level: 3
+    fortune-level: 2
+    unbreakable: true
+  elf:
+    level: 3
+    gui-slot: 12
+    character-name: "Elf"
+    display-name: "Świątecznego Elfa"
+    gradient-start: "#4ADE80"
+    gradient-end: "#15803D"
+    leather-color: "#16A34A"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk1MTI4OGYzZWVlZWFkYWE4Njc4ODZhZWVjZWIxMTJkZWIxNGNmMzUxODJmNWMzZWE4NThhZmU4YWM5ZTAwYSJ9fX0="
+    head-owner: ""
+    sword-material: "DIAMOND_SWORD"
+    pickaxe-material: "DIAMOND_PICKAXE"
+    armor-total: 10
+    armor-toughness: 8
+    knockback-resistance: 0.05
+    bonus-health: 2
+    sword-damage: 11
+    protection-level: 6
+    sharpness-level: 5
+    efficiency-level: 6
+    fortune-level: 3
+    unbreakable: true
+  pinokio:
+    level: 4
+    gui-slot: 13
+    character-name: "Pinokio"
+    display-name: "Drewnianego Pinokia"
+    gradient-start: "#FBBF24"
+    gradient-end: "#92400E"
+    leather-color: "#D97706"
+    head-texture: ""
+    head-owner: "Pinocchio"
+    sword-material: "DIAMOND_SWORD"
+    pickaxe-material: "DIAMOND_PICKAXE"
+    armor-total: 22
+    armor-toughness: 9
+    knockback-resistance: 0.1
+    bonus-health: 2
+    sword-damage: 12
+    protection-level: 6
+    sharpness-level: 6
+    efficiency-level: 6
+    fortune-level: 3
+    unbreakable: true
+  renifer:
+    level: 5
+    gui-slot: 14
+    character-name: "Renifer"
+    display-name: "Renifera Rudolfa"
+    gradient-start: "#D97706"
+    gradient-end: "#78350F"
+    leather-color: "#92400E"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTg3YzM0ZDJmYjVkYzdjZmY0YjM4MzJmYjZlOTU1ZThmMDA2ZjhjNzYxOTE5ZTFhN2EwM2IzZTNkZDVkY2NlZiJ9fX0="
+    head-owner: ""
+    sword-material: "DIAMOND_SWORD"
+    pickaxe-material: "DIAMOND_PICKAXE"
+    armor-total: 24
+    armor-toughness: 10
+    knockback-resistance: 0.15
+    bonus-health: 4
+    sword-damage: 13
+    protection-level: 6
+    sharpness-level: 6
+    efficiency-level: 7
+    fortune-level: 3
+    unbreakable: true
+  choinka:
+    level: 6
+    gui-slot: 15
+    character-name: "Choinka"
+    display-name: "Magicznej Choinki"
+    gradient-start: "#22C55E"
+    gradient-end: "#14532D"
+    leather-color: "#15803D"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzNiYTlhOTQ4ZWYxMjVhYWZkYjZiYzkxYmU2YzgwNGQ3MWFlZTE2NGJhMjE5N2IwYjIyNWE4NDdmZmYwNDhjMCJ9fX0="
+    head-owner: ""
+    sword-material: "DIAMOND_SWORD"
+    pickaxe-material: "DIAMOND_PICKAXE"
+    armor-total: 26
+    armor-toughness: 12
+    knockback-resistance: 0.15
+    bonus-health: 4
+    sword-damage: 14
+    protection-level: 7
+    sharpness-level: 7
+    efficiency-level: 7
+    fortune-level: 4
+    unbreakable: true
+  mikolaj:
+    level: 7
+    gui-slot: 28
+    character-name: "Mikołaj"
+    display-name: "Świętego Mikołaja"
+    gradient-start: "#EF4444"
+    gradient-end: "#FCA5A5"
+    leather-color: "#DC2626"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDczMmE0MTUzOWIzMDMzZmVmZDQzNTlhN2U0Njk5ZDMxOTVhZDdiODU1NWUwZDRiMjkxYWVkMTYxZmFhMDllYiJ9fX0="
+    head-owner: ""
+    sword-material: "DIAMOND_SWORD"
+    pickaxe-material: "DIAMOND_PICKAXE"
+    armor-total: 28
+    armor-toughness: 14
+    knockback-resistance: 0.2
+    bonus-health: 6
+    sword-damage: 16
+    protection-level: 7
+    sharpness-level: 7
+    efficiency-level: 8
+    fortune-level: 4
+    unbreakable: true
+  grinch:
+    level: 8
+    gui-slot: 29
+    character-name: "Grinch"
+    display-name: "Zielonego Grincha"
+    gradient-start: "#A3E635"
+    gradient-end: "#4D7C0F"
+    leather-color: "#65A30D"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTgzOGQ2MzBkNDk2ZjIxMjg1ZDQ5MDk5YzNmZDhkOTIxNDQyMTcyYTUxNjBjMWI1ZDQyYTUwODBmOWNmODE4YSJ9fX0="
+    head-owner: ""
+    sword-material: "NETHERITE_SWORD"
+    pickaxe-material: "NETHERITE_PICKAXE"
+    armor-total: 30
+    armor-toughness: 15
+    knockback-resistance: 0.25
+    bonus-health: 6
+    sword-damage: 17
+    protection-level: 8
+    sharpness-level: 8
+    efficiency-level: 8
+    fortune-level: 4
+    unbreakable: true
+  kula_sniezna:
+    level: 9
+    gui-slot: 30
+    character-name: "Kula Śnieżna"
+    display-name: "Śnieżnej Kuli"
+    gradient-start: "#BAE6FD"
+    gradient-end: "#0284C7"
+    leather-color: "#38BDF8"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2JiZThmZDFhYTM5ZjE1MDc2ZTg4NGRmZTZkZGI5YTNmMzc2MWRiMzFlMmIxZjk5NDBiNWRmZDM0ZDFjNGQifX19"
+    head-owner: ""
+    sword-material: "NETHERITE_SWORD"
+    pickaxe-material: "NETHERITE_PICKAXE"
+    armor-total: 32
+    armor-toughness: 16
+    knockback-resistance: 0.3
+    bonus-health: 8
+    sword-damage: 19
+    protection-level: 8
+    sharpness-level: 8
+    efficiency-level: 9
+    fortune-level: 5
+    unbreakable: true
+  gwiazda:
+    level: 10
+    gui-slot: 31
+    character-name: "Gwiazda"
+    display-name: "Gwiazdy Betlejemskiej"
+    gradient-start: "#FEF08A"
+    gradient-end: "#EAB308"
+    leather-color: "#FACC15"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzI3NTU5ODlhMmQ0YzRlODhiM2I3ZTc1OGNiMzNmM2QxMzA5NTc5MmY1NmJmMmUzZTdhMGUyNmE3YjUwM2NkYyJ9fX0="
+    head-owner: ""
+    sword-material: "NETHERITE_SWORD"
+    pickaxe-material: "NETHERITE_PICKAXE"
+    armor-total: 34
+    armor-toughness: 18
+    knockback-resistance: 0.35
+    bonus-health: 8
+    sword-damage: 20
+    protection-level: 9
+    sharpness-level: 9
+    efficiency-level: 9
+    fortune-level: 5
+    unbreakable: true
+  sniezynka:
+    level: 11
+    gui-slot: 32
+    character-name: "Śnieżynka"
+    display-name: "Lodowej Śnieżynki"
+    gradient-start: "#E0F2FE"
+    gradient-end: "#38BDF8"
+    leather-color: "#7DD3FC"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjJlYTQ1YWNhNDUwMjRkNDczMGM3YTA0ZmQ0N2ZlNGUzMTlmNWQzYjdlOWNlODBiMzFmZGM2NzE1MzllMWEzIn19fQ=="
+    head-owner: ""
+    sword-material: "NETHERITE_SWORD"
+    pickaxe-material: "NETHERITE_PICKAXE"
+    armor-total: 36
+    armor-toughness: 20
+    knockback-resistance: 0.4
+    bonus-health: 10
+    sword-damage: 22
+    protection-level: 9
+    sharpness-level: 9
+    efficiency-level: 10
+    fortune-level: 5
+    unbreakable: true
+  pingwin:
+    level: 12
+    gui-slot: 33
+    character-name: "Pingwin"
+    display-name: "Królewskiego Pingwina"
+    gradient-start: "#38BDF8"
+    gradient-end: "#1E293B"
+    leather-color: "#1E293B"
+    head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ5NDg2ZjJhYjM0YzBhMWM4NDhmZWM2ODVjZTRjMWE5ZDY1NTA0NDBhNDJiOTRmNDcwYmYyYWZiNTE3ZjIyZiJ9fX0="
+    head-owner: ""
+    sword-material: "NETHERITE_SWORD"
+    pickaxe-material: "NETHERITE_PICKAXE"
+    armor-total: 40
+    armor-toughness: 24
+    knockback-resistance: 0.5
+    bonus-health: 12
+    sword-damage: 24
+    protection-level: 10
+    sharpness-level: 10
+    efficiency-level: 10
+    fortune-level: 6
+    unbreakable: true

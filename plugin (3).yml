@@ -1,0 +1,25 @@
+name: BrutalSklep
+version: '1.0.0'
+main: pl.brutalbox.sklep.BrutalSklepPlugin
+api-version: '26.4'
+author: BrutalBox
+description: Prosty sklep PvP za pieniądze (Vault / EssentialsX) pod komendą /sklep
+softdepend:
+  - Vault
+
+commands:
+  sklep:
+    description: Otwiera sklep PvP za pieniądze
+    aliases:
+      - shop
+      - pvpsklep
+      - skleppvp
+    usage: /sklep [reload]
+
+permissions:
+  brutalsklep.use:
+    description: Pozwala otwierać sklep PvP pod /sklep
+    default: true
+  brutalsklep.admin:
+    description: Pozwala przeładować konfigurację sklepu
+    default: op
